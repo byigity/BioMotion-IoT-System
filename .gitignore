@@ -1,0 +1,4 @@
+# Local secret values; keep only secrets.example.h tracked.
+**/secrets.h
+.env
+.env.*
